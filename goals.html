@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goal Tracker - AI Powered Finance Advisor</title>
+  <meta name="description" content="Set and track your financial milestones seamlessly.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🤖</span>
+        FinanceAI
+      </a>
+      <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="advisor.html">AI Advisor</a>
+        <a href="goals.html" class="active-link">Goals</a>
+        <a href="tips.html">Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="goals" class="goals-section section-padding">
+      <div class="container">
+        <h2 class="section-title">Goal Tracker</h2>
+        
+        <div class="add-goal-container glass-card mb-4">
+          <h3>Add Financial Goal</h3>
+          <form id="goal-form" class="goal-form-grid">
+            <div class="form-group">
+              <label for="goal-name">Goal Name</label>
+              <input type="text" id="goal-name" required placeholder="e.g. Vacation Fund">
+            </div>
+            <div class="form-group">
+              <label for="goal-target">Target Amount ($)</label>
+              <input type="number" id="goal-target" required min="1">
+            </div>
+            <div class="form-group">
+              <label for="goal-saved">Current Saved ($)</label>
+              <input type="number" id="goal-saved" required min="0">
+            </div>
+            <div class="form-group">
+              <label for="goal-deadline">Deadline</label>
+              <input type="date" id="goal-deadline" required>
+            </div>
+            <div class="form-group" style="display:flex; align-items:flex-end;">
+              <button type="submit" class="submit-button w-100">Add Goal</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="goals-list" id="goals-list">
+          <!-- Goals will be populated here by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo">
+          <span class="logo-icon">🤖</span>
+          FinanceAI
+        </div>
+        <p class="footer-tagline">Smart budgeting. Real insights. Powered by AI.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About Project</h4>
+        <p class="academic-note">Built as an academic project | Guided by Prof. Koushik Dutta</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tech Stack</h4>
+        <ul class="tech-stack-list">
+          <li>HTML5 & CSS3</li>
+          <li>Vanilla JavaScript</li>
+          <li>Chart.js</li>
+          <li>Local Storage</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceAI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

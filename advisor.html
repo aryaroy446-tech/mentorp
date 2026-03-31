@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Advisor - AI Powered Finance Advisor</title>
+  <meta name="description" content="Chat with your AI financial advisor for smart tips.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🤖</span>
+        FinanceAI
+      </a>
+      <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="advisor.html" class="active-link">AI Advisor</a>
+        <a href="goals.html">Goals</a>
+        <a href="tips.html">Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="advisor" class="advisor-section section-padding">
+      <div class="container">
+        <h2 class="section-title">AI Advisor</h2>
+        <div class="chat-interface glass-card">
+          <div class="chat-messages" id="chat-messages">
+            <div class="message ai-message">
+              Hello! I'm your AI Finance Advisor. How can I help you manage your money today?
+            </div>
+            <div class="message ai-message typing-indicator hidden" id="typing-indicator">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          
+          <div class="quick-replies" id="quick-replies">
+            <button class="quick-reply-btn">How can I save more?</button>
+            <button class="quick-reply-btn">Am I overspending?</button>
+            <button class="quick-reply-btn">Tips for emergency fund</button>
+            <button class="quick-reply-btn">How to tackle debt?</button>
+          </div>
+          
+          <form class="chat-input-area" id="chat-form">
+            <input type="text" id="chat-input" placeholder="Ask a financial question..." required autocomplete="off">
+            <button type="submit" class="send-btn" aria-label="Send">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo">
+          <span class="logo-icon">🤖</span>
+          FinanceAI
+        </div>
+        <p class="footer-tagline">Smart budgeting. Real insights. Powered by AI.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About Project</h4>
+        <p class="academic-note">Built as an academic project | Guided by Prof. Koushik Dutta</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tech Stack</h4>
+        <ul class="tech-stack-list">
+          <li>HTML5 & CSS3</li>
+          <li>Vanilla JavaScript</li>
+          <li>Chart.js</li>
+          <li>Local Storage</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceAI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

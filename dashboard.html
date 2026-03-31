@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - AI Powered Finance Advisor</title>
+  <meta name="description" content="View your financial health and manage expenses.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🤖</span>
+        FinanceAI
+      </a>
+      <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" class="active-link">Dashboard</a>
+        <a href="advisor.html">AI Advisor</a>
+        <a href="goals.html">Goals</a>
+        <a href="tips.html">Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="dashboard" class="dashboard-section section-padding">
+      <div class="container">
+        <h2 class="section-title">Dashboard</h2>
+        
+        <div class="stats-grid">
+          <div class="stat-card glass-card">
+            <h4>Total Income</h4>
+            <div class="stat-value" id="total-income">$0.00</div>
+          </div>
+          <div class="stat-card glass-card">
+            <h4>Total Expenses</h4>
+            <div class="stat-value" id="total-expenses">$0.00</div>
+          </div>
+          <div class="stat-card glass-card">
+            <h4>Savings</h4>
+            <div class="stat-value" id="total-savings">$0.00</div>
+          </div>
+          <div class="stat-card glass-card">
+            <h4>Budget Health</h4>
+            <div class="stat-value" id="budget-health">Good</div>
+          </div>
+        </div>
+        
+        <div class="dashboard-layout">
+          <div class="charts-container glass-card">
+            <div class="chart-wrapper">
+              <h3>Expense Breakdown</h3>
+              <canvas id="expenseDoughnutChart"></canvas>
+            </div>
+            <div class="chart-wrapper mt-4">
+              <h3>Monthly Spending Trend</h3>
+              <canvas id="spendingLineChart"></canvas>
+            </div>
+          </div>
+          
+          <div>
+              <div class="add-expense-container glass-card">
+                <h3>Quick Add Expense</h3>
+                <form id="expense-form">
+                  <div class="form-group">
+                    <label for="exp-amount">Amount ($)</label>
+                    <input type="number" id="exp-amount" required step="0.01" min="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="exp-category">Category</label>
+                    <select id="exp-category" required>
+                      <option value="Food">Food</option>
+                      <option value="Transport">Transport</option>
+                      <option value="Bills">Bills</option>
+                      <option value="Entertainment">Entertainment</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="exp-desc">Description</label>
+                    <input type="text" id="exp-desc" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="exp-date">Date</label>
+                    <input type="date" id="exp-date" required>
+                  </div>
+                  <button type="submit" class="submit-button">Add Expense</button>
+                </form>
+              </div>
+              
+              <div class="add-income-container glass-card mt-4">
+                 <h3>Update Monthly Income</h3>
+                 <form id="income-form" class="inline-form">
+                    <div style="flex-grow: 1;">
+                        <input type="number" id="inc-amount" required step="0.01" min="0" placeholder="Monthly Income">
+                    </div>
+                    <button type="submit" class="submit-button inline-btn">Update</button>
+                 </form>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo">
+          <span class="logo-icon">🤖</span>
+          FinanceAI
+        </div>
+        <p class="footer-tagline">Smart budgeting. Real insights. Powered by AI.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About Project</h4>
+        <p class="academic-note">Built as an academic project | Guided by Prof. Koushik Dutta</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tech Stack</h4>
+        <ul class="tech-stack-list">
+          <li>HTML5 & CSS3</li>
+          <li>Vanilla JavaScript</li>
+          <li>Chart.js</li>
+          <li>Local Storage</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceAI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
